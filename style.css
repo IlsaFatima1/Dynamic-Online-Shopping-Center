@@ -18,7 +18,9 @@ button{
    color: white;
    letter-spacing: 2px;
    -webkit-border-before-width: 50%;
+   
 }
+
 button,h1{
     border: 50%;
 }
@@ -38,8 +40,8 @@ div.cc{
 }
 h3{
     color: navy;
-    background: rgb(106, 106, 252)  
-                                                                                                          blue;
+    background: rgb(106, 106, 252)   blue;
+    padding-left: 50px;
 }
  p {
     background-color:rgb(120, 120, 220);
